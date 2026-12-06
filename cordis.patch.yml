@@ -1,0 +1,9 @@
+- insert:
+    - id: subagent-freehand
+      name: 'dsh-subagent-freehand'
+    - id: tool-subagent-freehand
+      name: '@deepseek-ai/dsh-tool-subagent'
+      config:
+        provider: freehand
+        toolName: subagent_freehand
+        maxDepth: provider-managed

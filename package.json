@@ -1,0 +1,27 @@
+{
+  "name": "dsh-subagent-freehand",
+  "version": "0.1.0",
+  "description": "One-shot FreeHand subagent provider over the freehand CLI JSON event stream",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/*.js",
+    "cordis.patch.yml"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-brand": "0.2.2-rc.5",
+    "@deepseek-ai/schemastery": "~3.19.0"
+  }
+}
